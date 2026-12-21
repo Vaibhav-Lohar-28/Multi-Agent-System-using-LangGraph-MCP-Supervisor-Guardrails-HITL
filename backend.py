@@ -56,10 +56,10 @@ if not GROQ_API_KEY:
     raise ValueError("GROQ_API_KEY is missing. Please add it to your .env file.")
 
 # =========================
-# LLM - original model kept
+# LLM - configurable Groq model
 # =========================
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL") or "openai/gpt-oss-120b",
     api_key=GROQ_API_KEY,
 )
 

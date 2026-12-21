@@ -68,6 +68,7 @@ API Endpoints
 - `GET /health` — basic health check and features list
 
 Configuration & environment
+- Both the travel planner and destination extractor use `openai/gpt-oss-120b` by default. Set `GROQ_MODEL` in the environment or your local `.env` to use another supported Groq model.
 - Secrets and API keys are not included in the repo. Use environment variables or a `.env` file for any required keys consumed by `langgraph`, `langchain`, or other adapters.
 
 Development notes
